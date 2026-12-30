@@ -18,7 +18,7 @@ export function PageHero({
   alt: string;
 }) {
   return (
-    <section className="hero-flush relative flex min-h-[72svh] flex-col justify-end overflow-hidden bg-ink pb-14 pt-36 text-ivory sm:pb-16">
+    <section className="hero-flush relative flex min-h-[58svh] flex-col overflow-hidden bg-ink pb-12 pt-28 text-ivory sm:min-h-[62svh] sm:pb-14 lg:min-h-[68svh] lg:pt-40">
       <Image src={image} alt={alt} fill priority sizes="100vw" className="object-cover" />
       <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-ink via-ink/70 to-ink/40" />
 

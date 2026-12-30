@@ -11,7 +11,7 @@ export function HomeHero() {
   const reduce = useReducedMotion();
 
   return (
-    <section className="hero-flush relative flex min-h-[100svh] flex-col justify-end overflow-hidden bg-ink pb-16 pt-32 text-ivory sm:pb-20">
+    <section className="hero-flush relative flex min-h-[100svh] flex-col overflow-hidden bg-ink pb-12 pt-28 text-ivory sm:pb-16 lg:pt-40">
       <Image
         src="/images/hero-facade.jpg"
         alt="The Westmere arrival facade at dusk, bronze fins above a lit entrance canopy"
@@ -29,62 +29,14 @@ export function HomeHero() {
         className="absolute inset-y-0 left-0 w-full bg-gradient-to-r from-ink/70 to-transparent sm:w-3/5"
       />
 
-      <motion.div
-        aria-hidden
-        className="absolute left-5 right-5 top-[46%] h-px origin-left bg-gold/50 sm:left-8 sm:right-8 lg:left-10 lg:right-10"
-        initial={reduce ? false : { scaleX: 0 }}
-        animate={{ scaleX: 1 }}
-        transition={{ duration: 1.4, delay: 0.2, ease: EASE }}
-      />
-
       <div className="relative px-5 sm:px-8 lg:px-10">
-        <motion.svg
-          viewBox="0 0 64 64"
-          className="mb-8 h-14 w-14 text-gold sm:h-16 sm:w-16"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth={2}
-          strokeLinecap="square"
-          initial={reduce ? "show" : "hidden"}
-          animate="show"
-          variants={{ hidden: {}, show: { transition: { staggerChildren: 0.28, delayChildren: 0.35 } } }}
-        >
-          <motion.rect
-            x="1.5"
-            y="1.5"
-            width="61"
-            height="61"
-            strokeWidth={1}
-            opacity={0.5}
-            variants={{
-              hidden: { pathLength: 0, opacity: 0 },
-              show: { pathLength: 1, opacity: 0.5, transition: { duration: 1.4, ease: "easeInOut" } },
-            }}
-          />
-          <motion.path
-            d="M13 16 L25 48 L37 16"
-            variants={{
-              hidden: { pathLength: 0, opacity: 0 },
-              show: { pathLength: 1, opacity: 1, transition: { duration: 1.1, ease: "easeInOut" } },
-            }}
-          />
-          <motion.path
-            d="M27 16 L39 48 L51 16"
-            variants={{
-              hidden: { pathLength: 0, opacity: 0 },
-              show: { pathLength: 1, opacity: 1, transition: { duration: 1.1, ease: "easeInOut" } },
-            }}
-          />
-          <motion.path
-            d="M21.4 32 H42.6"
-            strokeWidth={1}
-            opacity={0.6}
-            variants={{
-              hidden: { pathLength: 0, opacity: 0 },
-              show: { pathLength: 1, opacity: 0.6, transition: { duration: 0.9, ease: "easeInOut" } },
-            }}
-          />
-        </motion.svg>
+        <motion.div
+          aria-hidden
+          className="mb-6 h-px origin-left bg-gold/50 sm:mb-7"
+          initial={reduce ? false : { scaleX: 0 }}
+          animate={{ scaleX: 1 }}
+          transition={{ duration: 1.4, delay: 0.2, ease: EASE }}
+        />
 
         <motion.div
           initial={reduce ? false : { opacity: 0, y: 18 }}
